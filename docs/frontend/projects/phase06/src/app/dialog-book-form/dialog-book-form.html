@@ -1,0 +1,41 @@
+<h2 mat-dialog-title>افزودن کتاب</h2>
+
+<mat-dialog-content>
+  <form [formGroup]="bookForm" class="flex flex-col gap-4 pt-2">
+
+    <mat-form-field appearance="outline" class="w-full">
+      <mat-label>نام کتاب</mat-label>
+      <input matInput formControlName="title" />
+      @if (bookForm.get('title')?.hasError('required') && bookForm.get('title')?.touched) {
+        <mat-error>نام کتاب الزامی است</mat-error>
+      }
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="w-full">
+      <mat-label>نام نویسنده</mat-label>
+      <input matInput formControlName="author" />
+      @if (bookForm.get('author')?.hasError('required') && bookForm.get('author')?.touched) {
+        <mat-error>نام نویسنده الزامی است</mat-error>
+      }
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="w-full">
+      <mat-label>ژانر</mat-label>
+      <input matInput formControlName="genre" />
+      @if (bookForm.get('genre')?.hasError('required') && bookForm.get('genre')?.touched) {
+        <mat-error>ژانر الزامی است</mat-error>
+      }
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="w-full">
+      <mat-label>تاریخ انتشار</mat-label>
+      <input matInput type="date" formControlName="publicationDate" />
+    </mat-form-field>
+
+  </form>
+</mat-dialog-content>
+
+<mat-dialog-actions align="end">
+  <button mat-button (click)="onCancel()">لغو</button>
+  <button mat-flat-button color="primary" (click)="onSubmit()">تایید</button>
+</mat-dialog-actions>

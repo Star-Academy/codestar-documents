@@ -1,0 +1,10 @@
+.book-card {
+  transition: all 0.2s ease;
+  border-radius: 18px;
+  border: solid 1px hsl(204, 100%, 60%);
+}
+
+.book-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px -5px rgb(0 0 0 / 0.1);
+}

@@ -1,0 +1,39 @@
+<mat-card class="book-card h-full flex flex-col border border-blue-400 shadow-blue-400 shadow-2xl">
+  <!-- هدر کارت -->
+  <mat-card-header>
+    <mat-card-title class="text-lg font-bold line-clamp-2">
+      عنوان کتاب:
+      {{ book().title }}
+    </mat-card-title>
+    <mat-card-subtitle class="mt-1">
+      نویسنده:
+      {{ book().author }}
+    </mat-card-subtitle>
+  </mat-card-header>
+
+  <!-- محتوای کارت -->
+  <mat-card-content class="flex-1 mt-3">
+    <div class="flex flex-col gap-2 text-sm text-gray-600">
+      <div class="flex items-center gap-2">
+        <mat-icon class="text-base">category</mat-icon>
+        <span>{{ book().genre }}</span>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <mat-icon class="text-base">calendar_today</mat-icon>
+        <span>{{ book().publicationDate || 'نامشخص' }}</span>
+      </div>
+    </div>
+  </mat-card-content>
+
+  <!-- دکمه‌های عملیات -->
+  <mat-card-actions class="flex justify-end gap-2 px-4 pb-3">
+    <button mat-icon-button color="primary" (click)="onEdit()" matTooltip="ویرایش">
+      <mat-icon>edit</mat-icon>
+    </button>
+
+    <button mat-icon-button color="warn" (click)="onDelete()" matTooltip="حذف">
+      <mat-icon>delete</mat-icon>
+    </button>
+  </mat-card-actions>
+</mat-card>
