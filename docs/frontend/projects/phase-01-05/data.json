@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Urban Architecture",
+    "description": "A modern cityscape featuring glass skyscrapers and geometric structures under a clear blue sky.",
+    "imageUrl": "https://picsum.photos/id/238/200/300"
+  },
+  {
+    "title": "Mountain Landscape",
+    "description": "Breathtaking view of snow-capped peaks rising above a dense pine forest in the early morning light.",
+    "imageUrl": "https://picsum.photos/id/239/200/300"
+  },
+  {
+    "title": "Ocean Waves",
+    "description": "Powerful waves crashing against rocky cliffs along a dramatic coastal shoreline.",
+    "imageUrl": "https://picsum.photos/id/240/200/300"
+  },
+  {
+    "title": "Forest Path",
+    "description": "A quiet trail winding through a lush green forest filled with sunlight filtering through the trees.",
+    "imageUrl": "https://picsum.photos/id/241/200/300"
+  },
+  {
+    "title": "Desert Dunes",
+    "description": "Golden sand dunes stretching endlessly under the warm glow of a setting sun.",
+    "imageUrl": "https://picsum.photos/id/242/200/300"
+  },
+  {
+    "title": "City at Night",
+    "description": "Vibrant city lights reflecting on wet streets after rainfall in a bustling downtown area.",
+    "imageUrl": "https://picsum.photos/id/243/200/300"
+  },
+  {
+    "title": "Wildlife Portrait",
+    "description": "A close-up of a majestic eagle perched on a high branch overlooking a vast valley.",
+    "imageUrl": "https://picsum.photos/id/244/200/300"
+  },
+  {
+    "title": "Abstract Patterns",
+    "description": "Intricate geometric patterns and textures created by natural rock formations and shadows.",
+    "imageUrl": "https://picsum.photos/id/247/200/300"
+  }
+]
